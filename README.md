@@ -3,7 +3,7 @@ How to download and install FocusShield
 What you need: an Android phone (Android 8.0 or newer).
 
 1. Download
-On your phone, open the release link: [paste your GitHub release link]
+On your phone, open the release link: [(https://github.com/tesemadane7-ops/FocusShield/releases/tag/v1.1.0)]
 Scroll to Assets and tap FocusShield _v1.1.0.apk.
 If your browser warns that this type of file can be harmful, tap Download anyway. This warning appears for every app installed outside the Play Store.
 2. Allow the install
