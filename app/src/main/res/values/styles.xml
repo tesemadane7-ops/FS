@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SharpMaleTheme" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#536DFE</item>
+        <item name="android:alertDialogTheme">@style/ModernAlertDialogTheme</item>
+        <item name="android:timePickerDialogTheme">@style/ModernAlertDialogTheme</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F8FC</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="ModernAlertDialogTheme" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/modern_dialog_background</item>
+        <item name="android:colorAccent">#536DFE</item>
+        <item name="android:textColorPrimary">#172033</item>
+        <item name="android:textColorSecondary">#687386</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowMinWidthMajor">87%</item>
+        <item name="android:windowMinWidthMinor">87%</item>
+    </style>
+</resources>

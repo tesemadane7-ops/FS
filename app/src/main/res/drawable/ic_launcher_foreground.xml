@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <color android:color="#fff6ec"/>
+    </item>
+
+    <item
+        android:width="50dp"
+        android:height="50dp"
+        android:gravity="center">
+
+        <bitmap
+            android:src="@drawable/ic_sharp_male_foreground"
+            android:gravity="fill"
+            android:filter="true"/>
+
+    </item>
+
+</layer-list>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusShield</string>
+    <string name="service_desc">FocusShield checks on-screen labels only to detect the apps and sections you chose to block (such as Shorts or Reels). Nothing is stored or sent anywhere.</string>
+</resources>
